@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Saved weights and results
+models/
+results/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

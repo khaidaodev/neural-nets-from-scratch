@@ -17,6 +17,9 @@ whether it actually helps. The write-up below keeps the results that didn't work
 pip3 install -r requirements.txt
 ```
 
+The packages in `requirements.txt` are pinned to the exact versions I ran this with, on Python
+3.14.7, so installing from it gets the same ones.
+
 ## Testing and git
 
 Tests go in `tests/` and run with `python3 -m pytest tests/`. Most of them compare a hand-written

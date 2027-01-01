@@ -25,6 +25,9 @@ The packages in `requirements.txt` are pinned to the exact versions I ran this w
 Tests go in `tests/` and run with `python3 -m pytest tests/`. Most of them compare a hand-written
 gradient with a numerical one.
 
+The tests also run on GitHub on every push (`.github/workflows/tests.yml`), on Ubuntu with Python
+3.14 and the pinned versions from `requirements.txt`.
+
 ## Tools used
 
 Python and NumPy for everything, scikit-learn only for the digits dataset and one comparison model.
